@@ -1,6 +1,11 @@
 # Gcode toolbox
 This is a webapp that will help you generate gcode for simple operations in a fast way.
 
+<img width="1092" height="788" alt="Schermafbeelding 2026-02-09 092007" src="https://github.com/user-attachments/assets/240f5be9-8e08-4bc2-ba19-05a7a6fe14ed" />
+
+
+
+# Changelog
 
 ## V1.0
 * Multiple operation types
