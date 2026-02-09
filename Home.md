@@ -27,4 +27,3 @@ This is a webapp that will help you generate gcode for simple operations in a fa
 * Multilingual
 * Mm en inch support
 
-<img width="1092" height="788" alt="Schermafbeelding 2026-02-09 092007" src="https://github.com/user-attachments/assets/d0d0c1fb-09ee-4c99-b538-68e543e4e8c4" />
