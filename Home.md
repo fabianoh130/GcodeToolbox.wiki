@@ -18,7 +18,7 @@ This app is designed to generate G-code and can be a useful tool for CNC or 3D p
 
 This project was created out of my own need for a practical toolbox, and I want to make it available for others. I am not responsible for any damage, errors, or issues caused by using this app or the code it generates. Use it at your own risk.
 
-# Changelog
+# Version
 
 ## V1.0
 Download: [Gcode generator V1.0.zip](https://github.com/user-attachments/files/25291703/Gcode.generator.V1.0.zip)
