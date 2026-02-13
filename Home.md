@@ -10,6 +10,11 @@ Once in the app use the parameters to choose and configure your operation and cl
 # Bugs or ideas?
 Im still working on this project. If you encounter any bugs or have ideas for new functionality, please feel free to leave an issue and ill try to get back to you as soon as i can.
 
+## Future plans
+Things im considering doing in the future versions:
+* Run this on a webserver so you guys always use the latest version
+* Try to include support for directly cutting a .dxf file
+
 # Support this project
 If you like this project and want to support me, feel free to do so via [this link](https://ko-fi.com/fabianoh130).
 
