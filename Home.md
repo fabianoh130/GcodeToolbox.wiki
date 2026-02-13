@@ -3,11 +3,20 @@ This is a webapp that will help you generate gcode for simple operations in a fa
 
 <img width=100% alt="Schermafbeelding 2026-02-09 095650" src="https://github.com/user-attachments/assets/a60f3a5e-c1b9-448b-ab7e-7a6e28162c91" />
 
+# How to use this app
+This app is designed as a webpage. This was done to make it easy to run without any advanced technical knowledge and still be compatible across operating systems. To use this app simply download the .zip and extract it. Afterwards you can open the index.html with your browser.
+Once in the app use the parameters to choose and configure your operation and click the generate button. Afterwards you get the possibility to download the file or simply copy the gcode and open it with your machine. Enjoy!
+
 # Bugs or ideas?
 Im still working on this project. If you encounter any bugs or have ideas for new functionality, please feel free to leave an issue and ill try to get back to you as soon as i can.
 
 # Support this project
 If you like this project and want to support me, feel free to do so via [this link](https://ko-fi.com/fabianoh130).
+
+# Disclaimer
+This app is designed to generate G-code and can be a useful tool for CNC or 3D printing projects. Always review the generated code before running it on your machine.
+
+This project was created out of my own need for a practical toolbox, and I want to make it available for others. I am not responsible for any damage, errors, or issues caused by using this app or the code it generates. Use it at your own risk.
 
 # Changelog
 
