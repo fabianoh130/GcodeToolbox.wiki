@@ -19,7 +19,7 @@ Things im considering doing in the future versions:
 If you like this project and want to support me, feel free to do so via [this link](https://ko-fi.com/fabianoh130).
 
 # Disclaimer
-This app is designed to generate G-code and can be a useful tool for CNC or 3D printing projects. Always review the generated code before running it on your machine.
+Always review the generated code before running it on your machine.
 
 This project was created out of my own need for a practical toolbox, and I want to make it available for others. I am not responsible for any damage, errors, or issues caused by using this app or the code it generates. Use it at your own risk.
 
