@@ -21,6 +21,7 @@ This project was created out of my own need for a practical toolbox, and I want 
 # Changelog
 
 ## V1.0
+Download: [Gcode generator V1.0.zip](https://github.com/user-attachments/files/25291703/Gcode.generator.V1.0.zip)
 * Multiple operation types
 > * Shapes (Pocket, inner and outer contour)
 > > * Circle
