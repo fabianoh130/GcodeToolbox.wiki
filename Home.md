@@ -4,7 +4,7 @@ This is a webapp that will help you generate gcode for simple operations in a fa
 <img width=100% alt="Schermafbeelding 2026-02-09 095650" src="https://github.com/user-attachments/assets/a60f3a5e-c1b9-448b-ab7e-7a6e28162c91" />
 
 # How to use this app
-This app is designed as a webpage. This was done to make it easy to run without any advanced technical knowledge and still be compatible across operating systems. To use this app simply download the .zip and extract it. Afterwards you can open the index.html with your browser.
+This app is designed as a webpage. This was done to make it easy to run without any advanced technical knowledge and still be compatible across operating systems. To use this app simply download the .zip and extract it. Afterwards you can open the index.html with your browser. An internet connection should not be needed for this app. 
 Once in the app use the parameters to choose and configure your operation and click the generate button. Afterwards you get the possibility to download the file or simply copy the gcode and open it with your machine. Enjoy!
 
 # Bugs or ideas?
