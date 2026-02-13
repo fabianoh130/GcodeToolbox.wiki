@@ -25,3 +25,6 @@ This is a webapp that will help you generate gcode for simple operations in a fa
 * Multilingual
 * Mm en inch support
 
+# Support this project
+If you like this project and want to support me, feel free to do so via [this link](https://ko-fi.com/fabianoh130)
+
