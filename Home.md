@@ -25,6 +25,13 @@ This project was created out of my own need for a practical toolbox, and I want 
 
 # Version
 
+## V1.1
+Download: 
+[Gcode generator V1.1.zip](https://github.com/user-attachments/files/25317890/Gcode.generator.V1.1.zip)
+* Fixed bug where in inch mode 0.25 was not allowed
+* Fixed bug where in inch mode the preview speed was slow
+* Added spindle speed control upon a users request. 
+
 ## V1.0
 Download: [Gcode generator V1.0.zip](https://github.com/user-attachments/files/25291703/Gcode.generator.V1.0.zip)
 * Multiple operation types
