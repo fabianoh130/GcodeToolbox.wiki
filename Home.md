@@ -1,7 +1,8 @@
 # Gcode toolbox
 This is a webapp that will help you generate gcode for simple operations in a fast way.
 
-<img width=100% alt="Schermafbeelding 2026-02-09 095650" src="https://github.com/user-attachments/assets/a60f3a5e-c1b9-448b-ab7e-7a6e28162c91" />
+<img width="100%" alt="Gcode v2" src="https://github.com/user-attachments/assets/87435c04-079e-4ce7-971b-fc817221a78f" />
+
 
 # How to use this app
 This app is designed as a webpage. This was done to make it easy to run without any advanced technical knowledge and still be compatible across operating systems. To use this app simply download the .zip and extract it. Afterwards you can open the index.html with your browser. An internet connection should not be needed for this app. 
