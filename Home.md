@@ -26,9 +26,20 @@ This project was created out of my own need for a practical toolbox, and I want 
 
 # Version
 
+## V2.0
+Download: [Gcode generator V2.0.zip](https://github.com/user-attachments/files/25360136/Gcode.generator.V2.0.zip)
+* Added .dxf support (tested with .dxf's from Fusion360)
+* Added hexagon to shapes
+* Patterned holes shows total lenght
+* Keep tool down on facing operations
+* Gcode preview shows the requested shape. this makes validating the path easier.
+* Added dimensions bars to all views except isometric
+* Fixed letter scale bug
+* Added version number to UI. Click to go to the github download page.
+
+
 ## V1.1
-Download: 
-[Gcode generator V1.1.zip](https://github.com/user-attachments/files/25317890/Gcode.generator.V1.1.zip)
+Download:[Gcode generator V1.1.zip](https://github.com/user-attachments/files/25317890/Gcode.generator.V1.1.zip)
 * Fixed bug where in inch mode 0.25 was not allowed
 * Fixed bug where in inch mode the preview speed was slow
 * Added spindle speed control upon a users request. 
