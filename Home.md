@@ -30,6 +30,14 @@ This project was created out of my own need for a practical toolbox, and I want 
 
 # Version
 
+## V3.0
+Download: [Gcode generator V3.0.zip](https://github.com/user-attachments/files/25385235/Gcode.generator.V3.0.zip)
+* Added advanced/simple mode
+* Added Import and export settings
+* Settings are now saved in localstorage so you can pick up where you left.
+* Bugfixes in more complex .dxf paths 
+
+
 ## V2.0
 Download: [Gcode generator V2.0.zip](https://github.com/user-attachments/files/25360136/Gcode.generator.V2.0.zip)
 * Added .dxf support (tested with .dxf's from Fusion360)
