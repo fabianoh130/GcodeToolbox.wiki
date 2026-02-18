@@ -17,6 +17,9 @@ Things im considering doing in the future versions:
 * Rounded corners on rectangles
 * Circular bolt hole pattern
 * Finish pass
+* G2/G3 arcs
+* more fluent preview
+
 
 # Support this project
 If you like this project and want to support me, feel free to do so via [this link](https://ko-fi.com/fabianoh130).
