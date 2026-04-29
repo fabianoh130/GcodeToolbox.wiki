@@ -3,8 +3,6 @@
 ## Requirements
 
 - A modern browser (Chrome, Edge, Firefox, or similar)
-- Local project files (at least `index.html`, `main.js`, `styles.css`, `translations.js`)
-- Optional internet connection (for external script CDNs and online font fallback)
 
 ## Open the Tool
 
@@ -45,13 +43,3 @@ These preferences are stored in your browser and restored automatically next tim
 - Use **mm** units unless your machine workflow is inch-based.
 - Use conservative feeds and shallow total depth for first tests.
 - Keep **Safe height Z** high enough to clear clamps and stock.
-
-## Optional Offline Text Engraving Setup
-
-If you need text engraving without internet:
-
-1. Place `Roboto-Black.ttf` in `fonts/`.
-2. Optional: run `node scripts/fetch-font-base64.js`.
-3. Add `<script src="font-base64.js"></script>` in `index.html` before `main.js`.
-
-This allows letter engraving to work fully offline, including `file://` usage.
